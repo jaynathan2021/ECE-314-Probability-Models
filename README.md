@@ -1,0 +1,3 @@
+This repository contains completed labs from ECE 314, where probability and statistics concepts are explored through Python based simulations. Each notebook applies theory to practical problems, covering topics like Markov chains, hypothesis testing, and PCA. The work here demonstrates a progression of skills in modeling randomness, analyzing data, and implementing core probabilistic methods.
+
+Course Description: https://ece.illinois.edu/academics/courses/ece314
